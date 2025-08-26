@@ -3,8 +3,7 @@
     padding: 0px;
     box-sizing: border-box;
     font-family: 'Times New Roman', Times, serif;
-    background-color: black;
-    color: white;
+    /* background-color: black; */
 }
 .container{
     display: flex;
@@ -17,7 +16,7 @@
     height: 100px;
     border-radius: 50%;
     cursor: pointer;
-    background-color: rgba(68, 255, 0, 0.397);
+    background-color: rgba(68, 255, 0);
     margin-bottom: 10px;
     display: flex;
     justify-content: center;
@@ -28,5 +27,5 @@
     height: 50px;
     border-radius: 10px;
     cursor: pointer;
-    background-color: rgba(0, 251, 255, 0.397)
+    background-color: rgba(0, 251, 255)
 }
